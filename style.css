@@ -1,0 +1,14 @@
+body{
+    font-family: Arial;
+    padding: 20px;
+}
+
+input, select, button{
+    margin: 5px;
+    padding: 8px;
+}
+
+table{
+    margin-top: 20px;
+    width: 100%;
+}
